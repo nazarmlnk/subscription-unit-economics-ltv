@@ -1,0 +1,73 @@
+channel,month_num,predicted_retention_pct,predicted_cum_ltv,paid_cac
+Google Search,0,97.5,38.11,85.9
+Google Search,1,93.4,43.98,85.9
+Google Search,2,86.98,49.44,85.9
+Google Search,3,79.65,54.45,85.9
+Google Search,4,71.99,58.97,85.9
+Google Search,5,64.35,63.02,85.9
+Google Search,6,56.97,66.6,85.9
+Google Search,7,50.01,69.74,85.9
+Google Search,8,43.55,72.48,85.9
+Google Search,9,37.65,74.84,85.9
+Google Search,10,32.33,76.87,85.9
+Google Search,11,27.58,78.61,85.9
+Google Search,12,23.39,104.03,85.9
+Google Search,13,19.73,105.47,85.9
+Google Search,14,16.54,106.68,85.9
+Google Search,15,13.8,107.69,85.9
+Google Search,16,11.46,108.53,85.9
+Google Search,17,9.46,109.22,85.9
+Google Search,18,7.78,109.79,85.9
+Google Search,19,6.37,110.25,85.9
+Google Search,20,5.19,110.63,85.9
+Google Search,21,4.21,110.94,85.9
+Google Search,22,3.41,111.19,85.9
+Google Search,23,2.74,111.39,85.9
+Meta Ads,0,97.5,24.61,104.64
+Meta Ads,1,80.94,31.67,104.64
+Meta Ads,2,66.92,37.51,104.64
+Meta Ads,3,55.25,42.33,104.64
+Meta Ads,4,45.57,46.31,104.64
+Meta Ads,5,37.55,49.59,104.64
+Meta Ads,6,30.93,52.29,104.64
+Meta Ads,7,25.46,54.51,104.64
+Meta Ads,8,20.95,56.34,104.64
+Meta Ads,9,17.24,57.84,104.64
+Meta Ads,10,14.17,59.08,104.64
+Meta Ads,11,11.65,60.1,104.64
+Meta Ads,12,9.58,68.02,104.64
+Meta Ads,13,7.87,68.82,104.64
+Meta Ads,14,6.46,69.47,104.64
+Meta Ads,15,5.31,70.01,104.64
+Meta Ads,16,4.36,70.46,104.64
+Meta Ads,17,3.58,70.82,104.64
+Meta Ads,18,2.94,71.12,104.64
+Meta Ads,19,2.41,71.36,104.64
+Meta Ads,20,1.98,71.56,104.64
+Meta Ads,21,1.62,71.73,104.64
+Meta Ads,22,1.33,71.86,104.64
+Meta Ads,23,1.09,71.97,104.64
+Organic,0,97.5,34.99,0.0
+Organic,1,91.93,41.28,0.0
+Organic,2,84.46,47.05,0.0
+Organic,3,76.54,52.29,0.0
+Organic,4,68.66,56.99,0.0
+Organic,5,61.09,61.17,0.0
+Organic,6,53.98,64.86,0.0
+Organic,7,47.4,68.1,0.0
+Organic,8,41.4,70.93,0.0
+Organic,9,35.98,73.4,0.0
+Organic,10,31.12,75.53,0.0
+Organic,11,26.81,77.36,0.0
+Organic,12,23.0,98.27,0.0
+Organic,13,19.66,99.83,0.0
+Organic,14,16.75,101.17,0.0
+Organic,15,14.22,102.3,0.0
+Organic,16,12.03,103.26,0.0
+Organic,17,10.15,104.07,0.0
+Organic,18,8.54,104.75,0.0
+Organic,19,7.16,105.32,0.0
+Organic,20,5.99,105.79,0.0
+Organic,21,5.0,106.19,0.0
+Organic,22,4.16,106.52,0.0
+Organic,23,3.46,106.8,0.0

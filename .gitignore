@@ -1,0 +1,34 @@
+﻿# Raw & large datasets
+data/raw/*
+!data/raw/.gitkeep
+*.sql.gz
+*.dump
+
+# Secrets & environment variables
+.env
+.env.*
+*.ini
+secrets.json
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Tableau temp files
+*.twb~
+*.twbr~
+*.hyper
+*.tde
+Logs/
+CrashDumps/
+
+# IDE & OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
